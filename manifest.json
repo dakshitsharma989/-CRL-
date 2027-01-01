@@ -1,23 +1,23 @@
 {
   "id": "./",
-  "name": "VOID X: The Last Journey",
-  "short_name": "VOID X",
-  "description": "Drift, survive, and reach Mars.",
-  "start_url": "./",
+  "name": "Cricket Rank League",
+  "short_name": "CRL",
+  "description": "Cricket Rank League - Offline Cricket Manager",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "landscape",
-  "background_color": "#050510",
-  "theme_color": "#09051a",
+  "orientation": "portrait",
+  "background_color": "#0a1020",
+  "theme_color": "#101827",
   "icons": [
     {
-      "src": "./icon-192.png",
+      "src": "./logo-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icon-512.png",
+      "src": "./logo-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
